@@ -1,0 +1,41 @@
+Required Notice: Copyright (c) 2026 424x (https://github.com/424x)
+
+刷题卡带机（网页版）
+本项目自己的代码（index.html、js/、css/、templates/、icon.png）按 PolyForm Noncommercial License 1.0.0 授权，禁止商用。
+全文见 LICENSE.txt，或 https://polyformproject.org/licenses/noncommercial/1.0.0
+
+额外许可（在上述许可证之外另行授予）：
+你可以用本工具刷题，也可以用 templates/ 里的空题库写自己的题库，并把写好的题库用在任何地方，包括出售、收费课程和其他商业用途。
+你自己写的题目归你。填好的题库文件里带着空题库的格式和填写说明，也可以一起商用。
+这项许可只针对你自己写的题库。工具本身（包括修改版）不能出售，也不能放进收费的产品或服务里，和题库打包一起卖也不行。
+题库里如果用了别人的文字或图片，权利归原来的权利人，不在本许可里。
+
+免责声明：
+本工具不提供任何题目，使用者导入的题库、图片和其他内容由使用者自行负责；本工具及作者不对这些内容的任何侵权承担责任。
+复习安排仅供参考，不保证学习或考试结果。
+本项目是独立作品，与 Anki、任天堂（Nintendo Switch）没有关联，也未获其认可。
+
+Additional permission, granted in addition to the license above:
+You may use this tool to study, and may use the blank files in templates/ to write
+your own question banks. You may use the question banks you write for any purpose,
+including selling them, together with the layout and instructions that the blank
+files contain. The licensor claims no rights in the questions you write. This
+permission does not allow selling the tool itself, modified or not, including it in
+a paid product or service, or bundling it with a question bank that is sold. It
+grants no rights in third-party text or images used in a question bank.
+
+Disclaimer:
+This tool does not provide any questions. Users are solely responsible for the
+question banks, images and other content they import. The tool and its author accept
+no liability for any infringement in that content. Review scheduling is for
+reference only; no study or exam result is guaranteed.
+This is an independent project, not affiliated with or endorsed by Anki or Nintendo.
+
+下面的第三方组件不受上述许可证约束，按原来的许可证授权。
+
+----------------------------------------------------------------
+1. fflate 0.8.2（用来打开 Excel 文件）
+   Copyright (c) 2023 Arjun Barrett
+   许可证：MIT，全文见 licenses/fflate-MIT.txt
+   来源：https://www.npmjs.com/package/fflate/v/0.8.2
+   文件：vendor/fflate/fflate.js（即原包的 umd/index.js），未修改。

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>刷题卡带机</title>
+<meta name="description" content="自己写题库，像插卡带一样换着刷。按记得的程度安排复习，题目和进度只存在你的浏览器里，不会上传。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="刷题卡带机">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <p class="tip" id="tip" hidden></p>
+
+  <section id="home" style="display:flex;flex-direction:column;gap:14px">
+    <header><h1>刷题卡带机</h1></header>
+    <div id="shelf"></div>
+    <div class="empty" id="empty" hidden>
+      <h2>卡带架还是空的</h2>
+      <ol><li>下载空题库，写上自己的题目和答案</li><li>点「插入新卡带」，选刚才写好的文件</li><li>点卡带，开始刷</li></ol>
+    </div>
+    <button type="button" class="big" id="add">插入新卡带</button>
+    <input type="file" id="file" multiple hidden>
+    <div class="row"><button type="button" id="dlx">空题库 Excel 版</button><button type="button" id="dlt">空题库 记事本版</button><button type="button" id="paste">直接粘贴题目</button><button type="button" id="backup">备份全部卡带和进度</button></div>
+    <div class="panel" id="bkbox" hidden><h2>备份好了，存到哪里？</h2><div class="row"><button type="button" id="bkfile">存成文件</button><button type="button" id="bkcopy">复制成文字</button></div><p class="note" id="bkmsg" role="status"></p></div>
+    <div class="panel" id="pastebox" hidden>
+      <h2>粘贴题目</h2>
+      <p class="note">可以从 Excel 里选中「题目、答案」两列直接复制过来，也可以这样写：</p>
+      <textarea id="ptext" aria-label="粘贴题目" placeholder="问：题目写这里&#10;答：答案写这里&#10;&#10;问：下一题&#10;答：下一题的答案"></textarea>
+      <button type="button" id="pgo">读取</button>
+    </div>
+    <p class="note" id="msg" role="status"></p>
+    <p class="note">题目和进度只存在这个浏览器里，不会上传。清理浏览器数据会一起清掉，记得隔段时间备份一次。</p>
+    <p class="tip" id="ioshint" hidden>iPhone、iPad 请先点分享，选「添加到主屏幕」，再从桌面图标打开、插卡带。在 Safari 里放久了，存的内容可能会被系统清掉。</p>
+    <details class="note"><summary>说明和许可</summary>
+      <p>本工具不提供任何题目。你导入的题库和图片由你自己负责，本工具及作者不对其中的侵权内容承担责任。复习安排仅供参考。</p>
+      <p>你自己写的题库归你，可以商用；工具本身禁止商用，不能卖。<a href="LICENSE.txt">许可证</a>　<a href="NOTICE.txt">补充许可和第三方声明</a></p>
+      <p>© 2026 424x</p></details>
+  </section>
+
+  <section id="check" class="panel" hidden></section>
+
+  <section id="play" hidden style="display:flex;flex-direction:column;gap:12px">
+    <header><h1 id="pname"></h1><span id="count"></span><button type="button" id="eject">换卡带</button></header>
+    <div class="bar"><i id="prog"></i></div>
+    <div id="stat"></div>
+    <section id="set" class="panel" hidden></section>
+    <section class="card" id="view"></section>
+  </section>
+</main>
+<div id="zoom"><button type="button" id="zclose">关闭</button><img id="zimg" alt="放大的图片"></div>
+<script src="vendor/fflate/fflate.js"></script>
+<script src="js/parse.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
